@@ -2,7 +2,8 @@
 
 你好，我是范子恒。
 
-I'm an undergraduate physics student at Zhiyuan College, Shanghai Jiao Tong University.
+I'm an undergraduate physics student at  Shanghai Jiao Tong University.
+I really want to do something!
 
 ---
 
